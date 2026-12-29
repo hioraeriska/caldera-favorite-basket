@@ -41,3 +41,5 @@ Environment: `CT_API_KEY`, `RACE_COMMIT8`, `BOT_STATE`.
 ## License
 
 MIT
+
+Bounty: https://make.fun/bounty/predicted-predictions-week-01
