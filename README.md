@@ -42,4 +42,4 @@ Environment: `CT_API_KEY`, `RACE_COMMIT8`, `BOT_STATE`.
 
 MIT
 
-Bounty: https://make.fun/bounty/predicted-predictions-week-01
+[Race a live prediction market bot on predicted.gg for a week](https://make.fun/bounty/predicted-predictions-week-01)
